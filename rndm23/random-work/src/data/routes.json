@@ -1,0 +1,1250 @@
+[
+  {
+    "name": "Автозаводский район",
+    "sort_order": 1,
+    "sets": [
+      {
+        "title": "Набор 1. Парковая прогулка",
+        "sort_order": 1,
+        "tasks": [
+          {
+            "place_title": "Автозаводский парк",
+            "description": "найди главный вход парка и сосчитай колонны.",
+            "lat": 56.239426,
+            "lng": 43.853497,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Площадь Киселёва",
+            "description": "найди памятный объект в центре площади.",
+            "lat": 56.24079,
+            "lng": 43.8628,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер Славы",
+            "description": "найди Вечный огонь.",
+            "lat": 56.246365,
+            "lng": 43.871629,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 2. История автозавода",
+        "sort_order": 2,
+        "tasks": [
+          {
+            "place_title": "Музей истории ГАЗ",
+            "description": "найди внутри музея автомобиль «Победа».",
+            "lat": 56.25509,
+            "lng": 43.894157,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Серобусыгинский дом",
+            "description": "найди характерную деталь фасада.",
+            "lat": 56.253644,
+            "lng": 43.86533,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Проспект Октября",
+            "description": "найди дом с необычным оформлением входа.",
+            "lat": 56.249332,
+            "lng": 43.865283,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 3. Бульвары и скверы",
+        "sort_order": 3,
+        "tasks": [
+          {
+            "place_title": "Парк имени 777-летия Нижнего Новгорода",
+            "description": "найди озеро в парке.",
+            "lat": 56.262861,
+            "lng": 43.873309,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Бульвар имени Бусыгина",
+            "description": "найди участок с длинной аллеей.",
+            "lat": 56.268081,
+            "lng": 43.890683,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер имени Макарова",
+            "description": "найди мемориальный элемент сквера.",
+            "lat": 56.268046,
+            "lng": 43.879017,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 4. Соцгород",
+        "sort_order": 4,
+        "tasks": [
+          {
+            "place_title": "Центральная площадь Соцгорода",
+            "description": "найди здание с симметричным фасадом.",
+            "lat": 56.240589,
+            "lng": 43.861983,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Универмаг «Автозаводский»",
+            "description": "найди старую архитектурную деталь здания.",
+            "lat": 56.242849,
+            "lng": 43.864571,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Проспект Ильича",
+            "description": "найди сквер вдоль проспекта.",
+            "lat": 56.246466,
+            "lng": 43.846976,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 5. Зелёные уголки",
+        "sort_order": 5,
+        "tasks": [
+          {
+            "place_title": "Озеро на улице Пермякова",
+            "description": "найди место, откуда виден весь водоём.",
+            "lat": 56.268743,
+            "lng": 43.867432,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Сквер на улице Львовской",
+            "description": "найди центральную дорожку сквера.",
+            "lat": 56.26722,
+            "lng": 43.877836,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Парк у жилого района Мончегорский",
+            "description": "найди самую заметную прогулочную аллею.",
+            "lat": 56.233075,
+            "lng": 43.844714,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Канавинский район",
+    "sort_order": 2,
+    "sets": [
+      {
+        "title": "Набор 1. Стрелка",
+        "sort_order": 1,
+        "tasks": [
+          {
+            "place_title": "Стрелка",
+            "description": "найди место с видом на слияние Оки и Волги.",
+            "lat": 56.334386,
+            "lng": 43.975733,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Собор Александра Невского",
+            "description": "найди главный вход собора.",
+            "lat": 56.33347,
+            "lng": 43.971208,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Пакгаузы",
+            "description": "найди металлические конструкции исторических сооружений.",
+            "lat": 56.336176,
+            "lng": 43.972065,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 2. Ярмарочная история",
+        "sort_order": 2,
+        "tasks": [
+          {
+            "place_title": "Нижегородская ярмарка",
+            "description": "найди главный вход ярмарки.",
+            "lat": 56.328018,
+            "lng": 43.961497,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Спасский Староярмарочный собор",
+            "description": "найди купол собора.",
+            "lat": 56.33159,
+            "lng": 43.954147,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Площадь Ленина",
+            "description": "найди памятник или центральный композиционный элемент площади.",
+            "lat": 56.325953,
+            "lng": 43.959262,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 3. Парк и железная дорога",
+        "sort_order": 3,
+        "tasks": [
+          {
+            "place_title": "Парк имени 1 Мая",
+            "description": "найди главную аллею.",
+            "lat": 56.310739,
+            "lng": 43.934839,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Музей паровозов",
+            "description": "найди самый старый экспонат в музее.",
+            "lat": 56.284191,
+            "lng": 43.845893,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Московский вокзал",
+            "description": "найди часы на здании или вокзальной территории.",
+            "lat": 56.321512,
+            "lng": 43.945464,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 4. Вокзальный квартал",
+        "sort_order": 4,
+        "tasks": [
+          {
+            "place_title": "Площадь Революции",
+            "description": "найди центральную часть площади.",
+            "lat": 56.321473,
+            "lng": 43.946927,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Нижегородский цирк",
+            "description": "найди главный вход.",
+            "lat": 56.31822,
+            "lng": 43.952755,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Московский вокзал",
+            "description": "найди табличку с названием вокзала.",
+            "lat": 56.321595,
+            "lng": 43.945317,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 5. У воды",
+        "sort_order": 5,
+        "tasks": [
+          {
+            "place_title": "Благовещенский монастырь",
+            "description": "найди монастырскую стену и главный вход этой стены.",
+            "lat": 56.322322,
+            "lng": 43.975813,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Канавинский мост",
+            "description": "найди точку, откуда видна его конструкция.",
+            "lat": 56.326238,
+            "lng": 43.976363,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Набережная у Канавинского моста",
+            "description": "найди спуск к воде.",
+            "lat": 56.33018,
+            "lng": 43.968407,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ленинский район",
+    "sort_order": 3,
+    "sets": [
+      {
+        "title": "Набор 1. Парковый",
+        "sort_order": 1,
+        "tasks": [
+          {
+            "place_title": "Парк «Дубки»",
+            "description": "найди дерево с особенно широким стволом.",
+            "lat": 56.268105,
+            "lng": 43.919523,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Сквер имени Космонавта Комарова",
+            "description": "найди памятник Владимиру Комарову.",
+            "lat": 56.275498,
+            "lng": 43.934907,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Парк Станкозавода",
+            "description": "найди спортплощадку для паркура.",
+            "lat": 56.278259,
+            "lng": 43.941695,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 2. Станкозавод",
+        "sort_order": 2,
+        "tasks": [
+          {
+            "place_title": "Парк «Станкозавод»",
+            "description": "найди центральную дорожку.",
+            "lat": 56.277807,
+            "lng": 43.94134,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Сквер имени Луначарского",
+            "description": "найди скамейки вдоль прогулочной зоны.",
+            "lat": 56.292313,
+            "lng": 43.943208,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер на улице Премудрова",
+            "description": "найди самый заметный элемент благоустройства.",
+            "lat": 56.291912,
+            "lng": 43.916883,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 3. Улица Комарова",
+        "sort_order": 3,
+        "tasks": [
+          {
+            "place_title": "Сквер имени Космонавта Комарова",
+            "description": "найди стол для настольного тенниса.",
+            "lat": 56.27568,
+            "lng": 43.934636,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Рекреационная территория у реки Борзовки",
+            "description": "найди место, где дорожка проходит рядом с водой.",
+            "lat": 56.267885,
+            "lng": 43.926004,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер у дома № 14 на Снежной",
+            "description": "найди деталь благоустройства.",
+            "lat": 56.288683,
+            "lng": 43.917485,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 4. Просторы Ленинского",
+        "sort_order": 4,
+        "tasks": [
+          {
+            "place_title": "Сквер имени Воротынского",
+            "description": "найди центральную дорожку.",
+            "lat": 56.293014,
+            "lng": 43.95039,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Спасо-Преображенская церковь",
+            "description": "найди архитектурную деталь над входом.",
+            "lat": 56.256269,
+            "lng": 43.933969,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер труженикам тыла",
+            "description": "найди мемориальный элемент.",
+            "lat": 56.280604,
+            "lng": 43.926537,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 5. Городские детали",
+        "sort_order": 5,
+        "tasks": [
+          {
+            "place_title": "Парк «Дубки»",
+            "description": "сравни две разные породы деревьев.",
+            "lat": 56.268562,
+            "lng": 43.918967,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Сквер на проспекте Ленина",
+            "description": "найди необычную форму клумбы или дорожки.",
+            "lat": 56.28872,
+            "lng": 43.931435,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер «Техноткань»",
+            "description": "найди детскую площадку в сквере и прокатись на качелях.",
+            "lat": 56.292457,
+            "lng": 43.945192,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Московский район",
+    "sort_order": 4,
+    "sets": [
+      {
+        "title": "Набор 1. Бурнаковская низина",
+        "sort_order": 1,
+        "tasks": [
+          {
+            "place_title": "Экотропа «Бурнаковская низина»",
+            "description": "найди качели и прокатись на них.",
+            "lat": 56.34758,
+            "lng": 43.913935,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Бурнаковские озёра",
+            "description": "найди место, откуда видны оба берега водоёма.",
+            "lat": 56.34535,
+            "lng": 43.911095,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер в микрорайоне Бурнаковский",
+            "description": "найди главную прогулочную дорожку.",
+            "lat": 56.335833,
+            "lng": 43.912613,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 2. Площадь Героев",
+        "sort_order": 2,
+        "tasks": [
+          {
+            "place_title": "Сквер на площади Героев",
+            "description": "найди мемориальный элемент.",
+            "lat": 56.323969,
+            "lng": 43.881949,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Сквер у кинотеатра «Москва»",
+            "description": "найди входную часть здания.",
+            "lat": 56.315938,
+            "lng": 43.898711,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер имени Маршала Казакова",
+            "description": "найди памятную табличку.",
+            "lat": 56.320248,
+            "lng": 43.929556,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 3. Улица Чаадаева",
+        "sort_order": 3,
+        "tasks": [
+          {
+            "place_title": "Сквер у дома № 17 на Чаадаева",
+            "description": "найди центральную аллею.",
+            "lat": 56.33173,
+            "lng": 43.84663,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Сквер Целинников",
+            "description": "найди табличку с названием улицы.",
+            "lat": 56.330234,
+            "lng": 43.843515,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер у дома № 19 на Шаляпина",
+            "description": "найди самый заметный элемент благоустройства.",
+            "lat": 56.328926,
+            "lng": 43.918445,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 4. Берёзовская",
+        "sort_order": 4,
+        "tasks": [
+          {
+            "place_title": "Сквер у администрации Московского района",
+            "description": "найди вход в общественное пространство.",
+            "lat": 56.328881,
+            "lng": 43.871601,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Сквер на Берёзовской",
+            "description": "найди место для отдыха.",
+            "lat": 56.333974,
+            "lng": 43.871797,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер на улице Героя Безрукова",
+            "description": "найди дорожку, проходящую через сквер.",
+            "lat": 56.329834,
+            "lng": 43.879851,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 5. Зелёные маршруты",
+        "sort_order": 5,
+        "tasks": [
+          {
+            "place_title": "Экотропа «Бурнаковская низина»",
+            "description": "найди указатель маршрута.",
+            "lat": 56.347488,
+            "lng": 43.91308,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Сквер имени 50-летия Победы",
+            "description": "найди памятный знак.",
+            "lat": 56.33614,
+            "lng": 43.885479,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер на улице Генерала Клюева",
+            "description": "найди центральную часть сквера.",
+            "lat": 56.326935,
+            "lng": 43.880329,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Нижегородский район",
+    "sort_order": 5,
+    "sets": [
+      {
+        "title": "Набор 1. Кремлёвский",
+        "sort_order": 1,
+        "tasks": [
+          {
+            "place_title": "Нижегородский кремль",
+            "description": "найди Дмитриевскую башню.",
+            "lat": 56.327,
+            "lng": 44.002,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Михайло-Архангельский собор",
+            "description": "найди вход в собор.",
+            "lat": 56.328177,
+            "lng": 44.001813,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Чкаловская лестница",
+            "description": "найди верхнюю смотровую площадку.",
+            "lat": 56.3307,
+            "lng": 44.0095,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 2. Рождественская",
+        "sort_order": 2,
+        "tasks": [
+          {
+            "place_title": "Улица Рождественская",
+            "description": "найди дом с историческим фасадом.",
+            "lat": 56.32969,
+            "lng": 43.994178,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Строгановская церковь",
+            "description": "найди декоративные элементы фасада.",
+            "lat": 56.327336,
+            "lng": 43.98511,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Памятник Минину и Пожарскому",
+            "description": "найди памятник на площади Народного Единства.",
+            "lat": 56.32983,
+            "lng": 43.996726,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 3. Большая Покровская",
+        "sort_order": 3,
+        "tasks": [
+          {
+            "place_title": "Большая Покровская",
+            "description": "найди уличную скульптуру.",
+            "lat": 56.317093,
+            "lng": 43.994829,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Государственный банк",
+            "description": "найди необычную деталь оформления здания.",
+            "lat": 56.320128,
+            "lng": 43.998836,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Дом связи",
+            "description": "найди декоративные элементы фасада.",
+            "lat": 56.315656,
+            "lng": 43.993913,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 4. Видовые площадки",
+        "sort_order": 4,
+        "tasks": [
+          {
+            "place_title": "Александровский сад",
+            "description": "найди площадку с видом на Волгу.",
+            "lat": 56.330602,
+            "lng": 44.011406,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Чкаловская лестница",
+            "description": "найди место, откуда виден памятник Чкалову.",
+            "lat": 56.330325,
+            "lng": 44.00934,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Нижне-Волжская набережная",
+            "description": "найди спуск к воде.",
+            "lat": 56.331593,
+            "lng": 44.001091,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 5. Фёдоровская сторона",
+        "sort_order": 5,
+        "tasks": [
+          {
+            "place_title": "Фёдоровская набережная",
+            "description": "найди смотровую площадку.",
+            "lat": 56.326348,
+            "lng": 43.987481,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Памятник Жюлю Верну",
+            "description": "найди фигуру или композицию памятника.",
+            "lat": 56.324344,
+            "lng": 43.980866,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Благовещенский монастырь",
+            "description": "найди одну из башен или куполов.",
+            "lat": 56.32234,
+            "lng": 43.975925,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Приокский район",
+    "sort_order": 6,
+    "sets": [
+      {
+        "title": "Набор 1. Парк «Швейцария»",
+        "sort_order": 1,
+        "tasks": [
+          {
+            "place_title": "Парк «Швейцария»",
+            "description": "найди главный вход парка.",
+            "lat": 56.284509,
+            "lng": 43.980097,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Проспект Гагарина у парка",
+            "description": "найди панорамную точку с видом на Оку.",
+            "lat": 56.277154,
+            "lng": 43.97471,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер у улицы Горной",
+            "description": "найди начало прогулочной дорожки сквера.",
+            "lat": 56.257675,
+            "lng": 43.9739,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 2. Щёлоковский хутор",
+        "sort_order": 2,
+        "tasks": [
+          {
+            "place_title": "Лесопарк «Щёлоковский хутор»",
+            "description": "найди вход со стороны Горбатовской улицы в лесопарк.",
+            "lat": 56.275186,
+            "lng": 44.004528,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Церковь в “Щелковском хуторе”",
+            "description": "найди главный вход церкви.",
+            "lat": 56.275366,
+            "lng": 44.012384,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Первое озеро Щёлоковского хутора",
+            "description": "найди место, откуда видна береговая линия.",
+            "lat": 56.270451,
+            "lng": 44.005563,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 3. Ботанический",
+        "sort_order": 3,
+        "tasks": [
+          {
+            "place_title": "Ботанический сад ННГУ",
+            "description": "найди указатель у входа ботанического сада.",
+            "lat": 56.255345,
+            "lng": 44.00618,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Щёлоковский хутор",
+            "description": "найди участок с хвойными деревьями.",
+            "lat": 56.262217,
+            "lng": 44.006277,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Улица Академика Сахарова",
+            "description": "найди церковь Мартоны Московской",
+            "lat": 56.2584,
+            "lng": 44.012637,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 4. Природные виды",
+        "sort_order": 4,
+        "tasks": [
+          {
+            "place_title": "Парк «Швейцария»",
+            "description": "найди видовую площадку парка.",
+            "lat": 56.277154,
+            "lng": 43.97471,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Береговая зона Оки у парка",
+            "description": "найди место, откуда виден речной изгиб.",
+            "lat": 56.277154,
+            "lng": 43.97471,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер у проспекта Гагарина",
+            "description": "найди дорожку сквера с деревьями по обеим сторонам.",
+            "lat": 56.276892,
+            "lng": 43.977836,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 5. Лесные ориентиры",
+        "sort_order": 5,
+        "tasks": [
+          {
+            "place_title": "Щёлоковский хутор",
+            "description": "найди указатель в лесопарке на прогулочный маршрут.",
+            "lat": 56.277592,
+            "lng": 44.013091,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Второе озеро Щёлоковского хутора",
+            "description": "найди точку обзора на берег.",
+            "lat": 56.273468,
+            "lng": 44.012618,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Ботанический сад ННГУ",
+            "description": "найди информационную табличку о растениях сада.",
+            "lat": 56.254262,
+            "lng": 44.009237,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Советский район",
+    "sort_order": 7,
+    "sets": [
+      {
+        "title": "Набор 1. Пушкинский",
+        "sort_order": 1,
+        "tasks": [
+          {
+            "place_title": "Парк имени Пушкина",
+            "description": "найди памятный знак или бюст.",
+            "lat": 56.309402,
+            "lng": 43.995539,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Улица Пушкина",
+            "description": "найди здание с необычным оформлением фасада.",
+            "lat": 56.305369,
+            "lng": 43.989733,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Улица Белинского",
+            "description": "найди мемориал Бойцам народного ополчения",
+            "lat": 56.308669,
+            "lng": 43.99825,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 2. Театральный",
+        "sort_order": 2,
+        "tasks": [
+          {
+            "place_title": "Нижегородский театр оперы и балета",
+            "description": "найди главный вход театра.",
+            "lat": 56.315443,
+            "lng": 44.017212,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Советская площадь",
+            "description": "найди центральную часть площади.",
+            "lat": 56.296246,
+            "lng": 44.035539,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Улица Бекетова",
+            "description": "найди церковь иконы Владимирской-Оранской Богоматери и защитников Отечества.",
+            "lat": 56.294323,
+            "lng": 44.02931,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 3. Старые кварталы",
+        "sort_order": 3,
+        "tasks": [
+          {
+            "place_title": "Парк имени Пушкина",
+            "description": "найди главную аллею.",
+            "lat": 56.308732,
+            "lng": 43.992603,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Улица Студёная",
+            "description": "найди дом с исторической архитектурой.",
+            "lat": 56.314307,
+            "lng": 43.999941,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Площадь Горького",
+            "description": "найди главный памятник площади.",
+            "lat": 56.31359,
+            "lng": 43.990936,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 4. Щёлоковский лес",
+        "sort_order": 4,
+        "tasks": [
+          {
+            "place_title": "Щёлоковский хутор со стороны Советсого района",
+            "description": "найди вход в лесопарковую зону.",
+            "lat": 56.285719,
+            "lng": 44.030709,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Третье озеро Щёлоковского хутора",
+            "description": "найди место с обзором на воду.",
+            "lat": 56.275808,
+            "lng": 44.022255,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Ключи хутора",
+            "description": "найди родник лесопарка.",
+            "lat": 56.271807,
+            "lng": 44.011612,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 5. Городские ориентиры",
+        "sort_order": 5,
+        "tasks": [
+          {
+            "place_title": "Парк имени Пушкина",
+            "description": "найди сцену или площадку для мероприятий.",
+            "lat": 56.310332,
+            "lng": 43.999599,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Оперный театр",
+            "description": "найди декоративную деталь на фасаде.",
+            "lat": 56.315815,
+            "lng": 44.016871,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Улица Варварская",
+            "description": "найди Октябрьскую площадь.",
+            "lat": 56.323211,
+            "lng": 44.009862,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Сормовский район",
+    "sort_order": 8,
+    "sets": [
+      {
+        "title": "Набор 1. Историческое Сормово",
+        "sort_order": 1,
+        "tasks": [
+          {
+            "place_title": "Спасо-Преображенский собор",
+            "description": "найди главный вход собора.",
+            "lat": 56.3499,
+            "lng": 43.87166,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Школа Баррикад",
+            "description": "найди характерные детали кирпичного фасада.",
+            "lat": 56.356749,
+            "lng": 43.865335,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Музей истории завода «Красное Сормово»",
+            "description": "найди изображение исторического корабля или судна.",
+            "lat": 56.35977,
+            "lng": 43.869964,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 2. Сормовский парк",
+        "sort_order": 2,
+        "tasks": [
+          {
+            "place_title": "Сормовский парк",
+            "description": "найди вход со стороны бульвара Юбилейного.",
+            "lat": 56.34306,
+            "lng": 43.864288,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Спасо-Преображенский собор",
+            "description": "найди главный вход.",
+            "lat": 56.3499,
+            "lng": 43.87166,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Церковно-приходская школа",
+            "description": "найди характерные детали кирпичного фасада.",
+            "lat": 56.356749,
+            "lng": 43.865335,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 3. Светлоярский",
+        "sort_order": 3,
+        "tasks": [
+          {
+            "place_title": "Светлоярский парк",
+            "description": "найди прогулочную дорожку у воды.",
+            "lat": 56.358938,
+            "lng": 43.82533,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Копосовская дубрава",
+            "description": "найди участок с крупными деревьями.",
+            "lat": 56.371162,
+            "lng": 43.84509,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Сквер на улице Культуры",
+            "description": "найди центральную аллею.",
+            "lat": 56.348852,
+            "lng": 43.852377,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 4. Бульварная прогулка",
+        "sort_order": 4,
+        "tasks": [
+          {
+            "place_title": "Бульвар Юбилейный",
+            "description": "найди участок с деревьями по обеим сторонам.",
+            "lat": 56.345314,
+            "lng": 43.857522,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "ДК «Красное Сормово»",
+            "description": "найди главный вход.",
+            "lat": 56.343916,
+            "lng": 43.862842,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Улица Левинка",
+            "description": "найди церковь святой Нины, просветительницы Грузии.",
+            "lat": 56.34828,
+            "lng": 43.910779,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      },
+      {
+        "title": "Набор 5. Северные зелёные места",
+        "sort_order": 5,
+        "tasks": [
+          {
+            "place_title": "Светлоярский парк",
+            "description": "найди спортивную или прогулочную площадку.",
+            "lat": 56.358941,
+            "lng": 43.825324,
+            "needs_coord_check": false,
+            "sort_order": 1
+          },
+          {
+            "place_title": "Копосовская дубрава",
+            "description": "найди участок с крупными деревьями.",
+            "lat": 56.381904,
+            "lng": 43.83439,
+            "needs_coord_check": false,
+            "sort_order": 2
+          },
+          {
+            "place_title": "Копосовские озера",
+            "description": "пройди вдоль водоёмов.",
+            "lat": 56.38026,
+            "lng": 43.836167,
+            "needs_coord_check": false,
+            "sort_order": 3
+          }
+        ]
+      }
+    ]
+  }
+]
